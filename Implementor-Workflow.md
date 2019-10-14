@@ -8,4 +8,5 @@
    7. Create Encounter Types
 
 2. Go to UI Desinger Page
-   1. 
+   1. Create Concepts.
+   2. Create Forms
