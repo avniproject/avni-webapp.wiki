@@ -1,5 +1,3 @@
-# Setup
-
 1. Install and run UI Designer locally. 
 2. Create and Edit forms and other entities like encounter types, programs etc...
 3. When you want to deploy your local changes to staging, uat, or production then 
