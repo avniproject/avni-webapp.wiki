@@ -1,4 +1,3 @@
-## Steps to deploy your local changes to another environment(staing, uat, prod)
 ### Steps to deploy your local changes to another environment(staing, uat, prod)
 1. Install and run UI Designer locally. 
 2. Create and Edit forms and other entities like encounter types, programs etc...
